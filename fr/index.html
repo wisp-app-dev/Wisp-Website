@@ -2,25 +2,18 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src __HASHES__; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-CwBrfnPM5lqQsjc8Sfd+TunQPOF6hvHDO1L+aNRdw5U=' 'sha256-BJMbPgN1OxdhEHVw9tN/k3OvwxKQpZ4zErB2nA/XmJo='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Cg transform=%27translate(8 8) scale(.75)%27%3E%3Cpath fill=%27%23fff%27 d=%27M13 58V26C13 14 21 6 32 6s19 8 19 20v32l-6.3-5-6.4 5-6.3-5-6.3 5-6.4-5z%27/%3E%3Ccircle cx=%2725%27 cy=%2727%27 r=%273.6%27/%3E%3Ccircle cx=%2739%27 cy=%2727%27 r=%273.6%27/%3E%3C/g%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('wispTheme');if(/^(noir|violet|bleu|vert|rouge|rose)$/.test(t))document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>Wisp, bloqueur de pubs et de traqueurs</title>
-<meta name="description" content="Wisp bloque les publicités et les traqueurs pendant que vous naviguez. Extension Chrome gratuite, aussi disponible sur Android et iOS.">
-<link rel="canonical" href="https://get-wisp-app.com/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Wisp, bloqueur de pubs et de traqueurs">
-<meta property="og:description" content="Surfez léger, comme un fantôme.">
-<meta property="og:url" content="https://get-wisp-app.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* couleurs : mêmes thèmes que l'extension Wisp (noir par défaut) */
+/* couleurs : mêmes thèmes que l'extension Wisp 1.7.5 (noir par défaut) */
 :root,html[data-theme="noir"]{--bg:#000;--panel:#0d0d0d;--panel2:#141414;--ink:#fff;--mute:#9a9a9a;--v:#fff;--p:#7a7a7a;--line:#ffffff24;--glow:#1f1f1f;--btn-bg:#000;--btn-b:#ffffff55;--btn-hover-bg:#fff;--btn-hover-ink:#000;--hover-b:#ffffff55;--hover-bg:#141414;--sw-off:#2b2b2b;--sw-b-off:#ffffff2e;--sw-on:#fff;--sw-b-on:#fff;--knob-on:#000;--cnt1:#fff;--cnt2:#8c8c8c;--g2:#cccccc;--eye:#000;--logo-glow:#ffffff55;--dl:#fff;--cta-bg:#000;--cta-ink:#fff;--cta-b:#fff;--cta-hover-bg:#fff;--cta-hover-ink:#000;--cta-shadow:#ffffff33}
 html[data-theme="violet"]{--bg:#171233;--panel:#221b4a;--panel2:#2d2560;--ink:#f3f0ff;--mute:#a79fd6;--v:#8b7cff;--p:#ff8fc8;--line:#ffffff14;--glow:#3a2c86;--btn-bg:#3a3270;--btn-b:var(--line);--btn-hover-bg:#4a4190;--btn-hover-ink:var(--ink);--hover-b:#ffffff40;--hover-bg:#2a2360;--sw-off:#3a3270;--sw-b-off:transparent;--sw-on:linear-gradient(90deg,var(--v),var(--p));--sw-b-on:transparent;--knob-on:#fff;--cnt1:#fff;--cnt2:#b9adff;--g2:#cfc6ff;--eye:#281c60;--logo-glow:#8b7cff99;--dl:var(--p);--cta-bg:linear-gradient(90deg,var(--v),var(--p));--cta-ink:#201650;--cta-b:transparent;--cta-hover-bg:linear-gradient(90deg,var(--v),var(--p));--cta-hover-ink:#201650;--cta-shadow:#ffffff33}
 html[data-theme="bleu"]{--bg:#111f31;--panel:#1c304a;--panel2:#253e5f;--ink:#f0f6ff;--mute:#a2b9d7;--v:#75b1ff;--p:#8ff6ff;--line:#ffffff14;--glow:#2b5388;--btn-bg:#334d71;--btn-b:var(--line);--btn-hover-bg:#3e6393;--btn-hover-ink:var(--ink);--hover-b:#ffffff40;--hover-bg:#213959;--sw-off:#334d71;--sw-b-off:transparent;--sw-on:linear-gradient(90deg,var(--v),var(--p));--sw-b-on:transparent;--knob-on:#fff;--cnt1:#fff;--cnt2:#add1ff;--g2:#c7dfff;--eye:#1c395f;--logo-glow:#75b1ff99;--dl:var(--p);--cta-bg:linear-gradient(90deg,var(--v),var(--p));--cta-ink:#142f52;--cta-b:transparent;--cta-hover-bg:linear-gradient(90deg,var(--v),var(--p));--cta-hover-ink:#142f52;--cta-shadow:#ffffff33}
@@ -35,7 +28,7 @@ body{background:radial-gradient(ellipse 1300px 900px at 50% 0,var(--glow) 0,tran
 h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;line-height:1.02;letter-spacing:-.025em}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:12px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-right,0px)) 0 max(24px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
 .logo{display:flex;align-items:center;gap:10px;font:800 1.5rem "Bricolage Grotesque",sans-serif;text-decoration:none;letter-spacing:-.03em}
 .logo svg{width:34px;height:34px;filter:drop-shadow(0 0 8px var(--logo-glow))}
@@ -89,10 +82,11 @@ h2{font-size:clamp(2.1rem,4.4vw,3.4rem);font-weight:800;max-width:14em}
 .sw input:focus-visible+.track{outline:3px solid var(--accent);outline-offset:3px}
 .count{margin-top:18px;color:var(--mute)}
 .count b{font:800 3rem "Bricolage Grotesque",sans-serif;color:var(--ink);display:block;line-height:1}
-.mock{position:relative;background:var(--panel);border:1.5px solid var(--line);border-radius:20px;overflow:hidden}
+.mock{background:var(--panel);border:1.5px solid var(--line);border-radius:20px;overflow:hidden}
 .bar{display:flex;gap:7px;align-items:center;padding:12px 16px;border-bottom:1.5px solid var(--line)}
 .bar i{width:11px;height:11px;border-radius:50%;background:var(--line)}
 .bar span{margin-left:10px;font-size:.85rem;color:var(--mute)}
+.mock{position:relative}
 .page{position:relative;min-height:440px;display:grid;grid-template-columns:1fr 150px;gap:20px;padding:22px;overflow:hidden}
 .ln{height:12px;border-radius:6px;background:var(--line);margin:10px 0}
 .ln.t{height:22px;width:70%;background:var(--mute);opacity:.5;margin-bottom:18px}
@@ -173,18 +167,17 @@ footer{padding:0 0 40px;color:var(--mute);font-size:.92rem;display:flex;justify-
 <a class="lnk" href="#telecharger">Télécharger</a>
 </div>
 </nav>
-<main>
 <header class="hero" id="top">
 <div>
 <h1>Surfez léger, comme un fantôme.</h1>
 <p class="lead">Wisp bloque les publicités et les traqueurs pendant que vous naviguez. Les pages se chargent plus vite, et personne ne vous suit à la trace.</p>
 <div class="btns">
-<a class="btn pri" data-k="chrome" href="https://chromewebstore.google.com/detail/dlfnhnangapojnglnpgoahjeeldaebdb?utm_source=item-share-cb" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5h8.2M8.9 14l-4.1-7.1M15.1 14l-4.1 7.1"/></svg>Ajouter à Chrome</a>
+<a class="btn pri" data-k="chrome" href="#telecharger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5h8.2M8.9 14l-4.1-7.1M15.1 14l-4.1 7.1"/></svg>Ajouter à Chrome</a>
 <a class="btn" href="#telecharger">Voir l’appli mobile</a>
 </div>
 <p class="hint">Gratuit sur le Chrome Web Store. Aussi disponible sur Android et iOS.</p>
 </div>
-<div class="stage" id="stage" role="button" tabindex="0" aria-label="Le fantôme Wisp qui suit votre curseur du regard. Touchez-le pour lui faire un clin d’œil.">
+<div class="stage" id="stage" role="img" aria-label="Le fantôme Wisp qui suit votre curseur du regard. Touchez-le pour lui faire un clin d’œil.">
 <span class="orb a"></span><span class="orb b"></span><span class="orb c"></span>
 <div class="shadow"></div>
 <div class="float">
@@ -205,10 +198,10 @@ footer{padding:0 0 40px;color:var(--mute);font-size:.92rem;display:flex;justify-
 <p class="sub">Une page ordinaire, avant et après. Les pubs et les pop-ups arrivent un par un. Activez Wisp et regardez-les partir en poussière. Simulation illustrative.</p>
 <div class="demo">
 <div>
-<label class="sw"><input type="checkbox" id="tg" autocomplete="off"><span class="track"></span>Wisp <span id="st">désactivé</span></label>
+<label class="sw"><input type="checkbox" id="tg"><span class="track"></span>Wisp <span id="st">désactivé</span></label>
 <p class="count" aria-live="polite"><b id="n">0</b>éléments bloqués sur cette page</p>
 </div>
-<div class="mock" id="mock" aria-hidden="true">
+<div class="mock" id="mock">
 <div class="bar"><i></i><i></i><i></i><span>un-site-quelconque.fr</span></div>
 <div class="page">
 <div>
@@ -240,12 +233,12 @@ footer{padding:0 0 40px;color:var(--mute);font-size:.92rem;display:flex;justify-
 <section aria-labelledby="h-col" style="padding-top:0">
 <h2 id="h-col">Choisissez votre couleur</h2>
 <div class="colors" id="colors" role="radiogroup" aria-labelledby="h-col">
-<button type="button" role="radio" data-t="noir" aria-checked="true"><img src="/themes/noir.png" alt="" width="64" height="64" loading="lazy" decoding="async"><small>Noir</small></button>
-<button type="button" role="radio" data-t="violet" aria-checked="false"><img src="/themes/violet.png" alt="" width="64" height="64" loading="lazy" decoding="async"><small>Violet</small></button>
-<button type="button" role="radio" data-t="bleu" aria-checked="false"><img src="/themes/bleu.png" alt="" width="64" height="64" loading="lazy" decoding="async"><small>Bleu</small></button>
-<button type="button" role="radio" data-t="vert" aria-checked="false"><img src="/themes/vert.png" alt="" width="64" height="64" loading="lazy" decoding="async"><small>Vert</small></button>
-<button type="button" role="radio" data-t="rouge" aria-checked="false"><img src="/themes/rouge.png" alt="" width="64" height="64" loading="lazy" decoding="async"><small>Rouge</small></button>
-<button type="button" role="radio" data-t="rose" aria-checked="false"><img src="/themes/rose.png" alt="" width="64" height="64" loading="lazy" decoding="async"><small>Rose</small></button>
+<button type="button" role="radio" data-t="noir" aria-checked="true"><img src="/themes/noir.png" alt="" width="64" height="64"><small>Noir</small></button>
+<button type="button" role="radio" data-t="violet" aria-checked="false"><img src="/themes/violet.png" alt="" width="64" height="64"><small>Violet</small></button>
+<button type="button" role="radio" data-t="bleu" aria-checked="false"><img src="/themes/bleu.png" alt="" width="64" height="64"><small>Bleu</small></button>
+<button type="button" role="radio" data-t="vert" aria-checked="false"><img src="/themes/vert.png" alt="" width="64" height="64"><small>Vert</small></button>
+<button type="button" role="radio" data-t="rouge" aria-checked="false"><img src="/themes/rouge.png" alt="" width="64" height="64"><small>Rouge</small></button>
+<button type="button" role="radio" data-t="rose" aria-checked="false"><img src="/themes/rose.png" alt="" width="64" height="64"><small>Rose</small></button>
 </div>
 </section>
 <section id="telecharger" style="padding-bottom:0">
@@ -254,9 +247,9 @@ footer{padding:0 0 40px;color:var(--mute);font-size:.92rem;display:flex;justify-
 <h2>Prenez Wisp partout.</h2>
 <p>Installez l’extension sur Chrome, ou téléchargez l’application sur votre téléphone.</p>
 <div class="btns">
-<a class="btn pri" data-k="chrome" href="https://chromewebstore.google.com/detail/dlfnhnangapojnglnpgoahjeeldaebdb?utm_source=item-share-cb" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5h8.2M8.9 14l-4.1-7.1M15.1 14l-4.1 7.1"/></svg>Ajouter à Chrome</a>
-<a class="btn" data-k="apk" href="/wisp-site/Wisp.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Télécharger l’APK (Android)</a>
-<a class="btn" data-k="ipa" href="/wisp-site/Wisp.ipa" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Télécharger l’IPA (iOS)</a>
+<a class="btn pri" data-k="chrome" href="#telecharger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5h8.2M8.9 14l-4.1-7.1M15.1 14l-4.1 7.1"/></svg>Ajouter à Chrome</a>
+<a class="btn" data-k="apk" href="#telecharger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Télécharger l’APK (Android)</a>
+<a class="btn" data-k="ipa" href="#telecharger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Télécharger l’IPA (iOS)</a>
 </div>
 </div>
 </section>
@@ -265,16 +258,15 @@ footer{padding:0 0 40px;color:var(--mute);font-size:.92rem;display:flex;justify-
 <div class="card" id="soutenir">
 <h2>Soutenir le projet</h2>
 <p>Wisp est gratuit et le restera. Si l’appli vous plaît, vous pouvez soutenir son développement avec un petit don.</p>
-<a class="btn pri" href="https://buymeacoffee.com/wisp.app" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>Faire un don</a>
+<a class="btn pri" href="https://buymeacoffee.com/wisp.app" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>Faire un don</a>
 </div>
 <div class="card" id="contact">
 <h2>Me contacter</h2>
 <p>Une question, un bug, une idée ?<br>Écrivez-moi à :<a class="mail" href="mailto:contact.pro@get-wisp-app.com">contact.pro@get-wisp-app.com</a></p>
-<a class="btn pri" href="mailto:contact.pro@get-wisp-app.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Envoyer un mail</a>
+<a class="btn pri" href="mailto:contact.pro@get-wisp-app.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Envoyer un mail</a>
 </div>
 </div>
 </section>
-</main>
 <footer><span>Wisp, version 2.0.0</span><span>Fait pour passer inaperçu.</span></footer>
 </div>
 <div class="toast" id="toast" role="status"></div>
@@ -284,7 +276,7 @@ var LINKS = {
   apk: "/wisp-site/Wisp.apk",
   ipa: "/wisp-site/Wisp.ipa"
 };
-
+ 
 (function(){
   var $=function(s){return document.querySelector(s)};
   var toast=$('#toast'),tt;
@@ -297,17 +289,16 @@ var LINKS = {
       if(k!=='chrome')a.setAttribute('download','');
       if(/^https?:/.test(LINKS[k])){a.target='_blank';a.rel='noopener noreferrer'}
     } else {
-      a.href='#telecharger';a.removeAttribute('target');a.removeAttribute('download');
       a.addEventListener('click',function(e){e.preventDefault();say(msgs[k])});
     }
   });
-
+ 
   var tg=$('#tg'),mock=$('#mock'),n=$('#n'),st=$('#st'),cv=$('#dust'),ctx=cv.getContext('2d'),
       items=[].slice.call(mock.querySelectorAll('.it')),timers=[],parts=[],raf=0,nraf,seen=false,
       calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
   function shown(el){return el.classList.contains('in')&&el.offsetParent!==null}
   function count(to){var from=+n.textContent,t0=performance.now();cancelAnimationFrame(nraf);
-    (function s(t){var p=Math.max(0,Math.min(1,(t-t0)/700));n.textContent=Math.round(from+(to-from)*p);if(p<1)nraf=requestAnimationFrame(s)})(t0)}
+    (function s(t){var p=Math.min(1,(t-t0)/700);n.textContent=Math.round(from+(to-from)*p);if(p<1)nraf=requestAnimationFrame(s)})(t0)}
   function arrive(){
     timers.forEach(clearTimeout);timers=[];
     items.forEach(function(el,i){el.classList.remove('in','dust','gone');
@@ -318,14 +309,13 @@ var LINKS = {
         cs=getComputedStyle(document.documentElement),cv_=function(n){return cs.getPropertyValue(n).trim()||'#fff'},
         cols=el.classList.contains('ad')?[cv_('--p'),cv_('--ink'),cv_('--v')]:el.tagName==='EM'?[cv_('--p'),cv_('--mute')]:[cv_('--ink'),cv_('--g2'),cv_('--v'),cv_('--p')],
         k=Math.min(170,Math.round(r.width*r.height/40));
-    // les minuteurs sont mémorisés : désactiver Wisp les annule tous
-    timers.push(setTimeout(function(){
+    setTimeout(function(){
       el.classList.add('dust');
       for(var i=0;i<k;i++){var fx=Math.random();
         parts.push({x:r.left-m.left+fx*r.width,y:r.top-m.top+Math.random()*r.height,vx:.4+Math.random()*1.7,vy:-.2-Math.random()*1.1,s:1.5+Math.random()*2.6,c:cols[i%cols.length],t0:performance.now()+fx*450,life:700+Math.random()*900})}
-      timers.push(setTimeout(function(){el.classList.remove('in','dust');el.classList.add('gone')},950));
+      setTimeout(function(){el.classList.remove('in','dust');el.classList.add('gone')},950);
       if(!raf)raf=requestAnimationFrame(tick);
-    },delay));
+    },delay);
   }
   function tick(t){
     var w=mock.clientWidth,h=mock.clientHeight,d=devicePixelRatio||1;
@@ -340,27 +330,21 @@ var LINKS = {
     var on=tg.checked;st.textContent=on?"activé":"désactivé";timers.forEach(clearTimeout);timers=[];
     if(on){var vis=items.filter(shown);count(vis.length);
       vis.forEach(function(el,i){if(calm){el.classList.remove('in');el.classList.add('gone')}else dust(el,i*70)})}
-    else{parts=[];count(0);arrive()}
+    else{count(0);arrive()}
   });
   new IntersectionObserver(function(es){if(es[0].isIntersecting&&!seen){seen=true;if(!tg.checked)arrive()}},{threshold:.25}).observe(mock);
-
-  var TH=['noir','violet','bleu','vert','rouge','rose'],cbox=$('#colors'),meta=document.querySelector('meta[name=theme-color]'),
-      dots=[].slice.call(cbox.querySelectorAll('button'));
+ 
+  var TH=['noir','violet','bleu','vert','rouge','rose'],cbox=$('#colors'),meta=document.querySelector('meta[name=theme-color]');
   function paint(){
     var cur=document.documentElement.dataset.theme;if(TH.indexOf(cur)<0)cur='noir';
-    dots.forEach(function(b){var on=b.dataset.t===cur;b.setAttribute('aria-checked',String(on));b.tabIndex=on?0:-1});
+    cbox.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-checked',String(b.dataset.t===cur))});
     if(meta)meta.content=getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()||'#000';
   }
-  function pick(b){
+  cbox.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
     document.documentElement.dataset.theme=b.dataset.t;
     try{localStorage.setItem('wispTheme',b.dataset.t)}catch(x){}
     paint();
-  }
-  cbox.addEventListener('click',function(e){var b=e.target.closest('button');if(b)pick(b)});
-  cbox.addEventListener('keydown',function(e){
-    var step={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key],i=dots.indexOf(e.target);
-    if(!step||i<0)return;
-    e.preventDefault();var b=dots[(i+step+dots.length)%dots.length];pick(b);b.focus();
   });
   paint();
 
@@ -373,26 +357,21 @@ var LINKS = {
     tgt.x=cl((e.clientX-(r.left+r.width/2))/(innerWidth/2));
     tgt.y=cl((e.clientY-(r.top+r.height/2))/(innerHeight/2));
     last=performance.now();
-  },{passive:true});
-  var anim=0;
+  });
   function loop(t){
     if(t-last>2500){tgt.x=Math.sin(t/1700)*.7;tgt.y=Math.cos(t/2300)*.35}
     cur.x+=(tgt.x-cur.x)*.08;cur.y+=(tgt.y-cur.y)*.08;
     tilt.style.transform='rotateY('+(cur.x*20)+'deg) rotateX('+(-cur.y*13)+'deg)';
     face.setAttribute('transform','translate('+(cur.x*4.5)+' '+(cur.y*3.5)+')');
-    anim=requestAnimationFrame(loop);
+    requestAnimationFrame(loop);
   }
-  // l'animation s'arrête quand le fantôme est hors de l'écran
-  if(!reduce)new IntersectionObserver(function(es){
-    cancelAnimationFrame(anim);if(es[es.length-1].isIntersecting)anim=requestAnimationFrame(loop);
-  }).observe(stage);
+  if(!reduce)requestAnimationFrame(loop);
   function blink(){ghost.classList.add('blink');setTimeout(function(){ghost.classList.remove('blink')},140);setTimeout(blink,2200+Math.random()*3200)}
-  var wt,bt;
-  function wink(){ghost.classList.add('wink');clearTimeout(wt);wt=setTimeout(function(){ghost.classList.remove('wink')},750)}
+  function wink(){ghost.classList.add('wink');setTimeout(function(){ghost.classList.remove('wink')},750)}
   if(!reduce){setTimeout(blink,1800);setInterval(wink,9000)}
-  function boo(){wink();bub.classList.add('show');clearTimeout(bt);bt=setTimeout(function(){bub.classList.remove('show')},1100)}
-  stage.addEventListener('click',boo);
-  stage.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();boo()}});
+  stage.addEventListener('click',function(){
+    wink();bub.classList.add('show');setTimeout(function(){bub.classList.remove('show')},1100);
+  });
 })();
 </script>
 </body>
